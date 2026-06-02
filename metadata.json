@@ -1,0 +1,6 @@
+{
+  "name": "WEMZ Fashion Sense",
+  "description": "An aggressive minimalist streetwear e-commerce and editorial brand statement lookbook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
